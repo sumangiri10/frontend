@@ -1,0 +1,125 @@
+.about-container {
+  width: 100%;
+  margin: 0;
+  padding: 2rem;
+  background: linear-gradient(135deg, #1e81b0, #eeeee4);
+  min-height: 100vh;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.about-content {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  align-items: center;
+}
+
+.text-section {
+  flex: 2;
+  padding: 2rem;
+  background: rgba(33, 19, 13, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.intro {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: #e0e0e0;
+}
+
+.image-section {
+  flex: 1;
+  padding: 1rem;
+  background: rgba(33, 19, 13, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  min-height: 200px;
+}
+
+.image-placeholder {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #d2a679;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.tech-section {
+  padding: 2rem;
+  background: rgba(135, 62, 35, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  margin-bottom: 3rem;
+}
+
+.developer-info {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #d1d1d1;
+}
+
+.tech-stack {
+  list-style-type: none;
+  padding: 0;
+}
+
+.tech-stack li {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #c0c0c0;
+  position: relative;
+}
+
+.tech-stack li:before {
+  content: "›";
+  color: #873e23;
+  margin-right: 0.5rem;
+}
+
+.mission-section {
+  padding: 2rem;
+  background: rgba(33, 19, 13, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.mission {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+  }
+  .text-section,
+  .image-section {
+    margin-bottom: 2rem;
+  }
+  .image-section {
+    min-height: 100px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+.about-image {
+  max-width: 80%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto;
+}

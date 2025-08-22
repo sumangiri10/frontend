@@ -1,0 +1,459 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Navbar Container */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: #000;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation Links Container */
+nav > div,
+nav {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* All Navigation Links */
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+nav a:hover {
+  color: #ccc;
+}
+
+/* Active link styles - FOR ALL LINKS */
+nav a.active {
+  color: white;
+  font-weight: 600;
+}
+
+nav a.active::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 2px;
+  background: white;
+  border-radius: 1px;
+}
+
+/* Logout button */
+nav button {
+  background: none;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+nav button:hover {
+  color: #ccc;
+}
+
+/* Focus states for accessibility */
+nav a:focus,
+nav button:focus {
+  outline: 2px solid white;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Auth Forms Container */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* Form page container - ONLY for pages with forms */
+.auth-page {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* Main form container */
+.auth-page h1 {
+  color: #333;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.auth-page p {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Form styling */
+form {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e9ecef;
+}
+
+/* Form field containers */
+form > div {
+  margin-bottom: 1.5rem;
+}
+
+/* Labels */
+form label {
+  display: block;
+  color: #333;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* Input fields */
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+/* Input focus states */
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="password"]:focus {
+  outline: none;
+  border-color: #000;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Input hover states */
+form input[type="text"]:hover,
+form input[type="email"]:hover,
+form input[type="password"]:hover {
+  border-color: #666;
+}
+
+/* Submit button */
+form button[type="submit"] {
+  width: 100%;
+  background: #000;
+  color: white;
+  border: none;
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 0.5rem;
+}
+
+/* Submit button hover */
+form button[type="submit"]:hover {
+  background: #333;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Submit button active */
+form button[type="submit"]:active {
+  transform: translateY(0);
+}
+
+.profile-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: linear-gradient(135deg, #21130d, #873e23);
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.profile-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #f5f5f5;
+  margin-bottom: 1rem;
+}
+
+.edit-button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: #873e23;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.edit-button:hover {
+  background-color: #a14e2b;
+}
+
+.profile-view {
+  padding: 1.5rem;
+  background: rgba(33, 19, 13, 0.9);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.profile-view p {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+  color: #e0e0e0;
+}
+
+.profile-edit {
+  padding: 1.5rem;
+  background: rgba(33, 19, 13, 0.9);
+  border-radius: 8px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  border: 1px solid #873e23;
+  border-radius: 4px;
+  background-color: #2d1a10;
+  color: #e0e0e0;
+  font-size: 1rem;
+}
+
+.textarea-field {
+  width: 100%;
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  border: 1px solid #873e23;
+  border-radius: 4px;
+  background-color: #2d1a10;
+  color: #e0e0e0;
+  font-size: 1rem;
+  min-height: 80px;
+  resize: vertical;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.go-back-button,
+.update-button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.go-back-button {
+  background-color: #873e23;
+  color: #ffffff;
+}
+
+.go-back-button:hover {
+  background-color: #a14e2b;
+}
+
+.update-button {
+  background-color: #5c2f1a;
+  color: #ffffff;
+}
+
+.update-button:hover {
+  background-color: #7a3d22;
+}
+
+.create-question-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 3rem auto;
+  padding: 2rem 3rem;
+  background: #f5f5f5;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.create-question-form {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 6px;
+  border: 1px solid #e1e1e1;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 0.5rem;
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  background: #fafafa;
+  color: #333333;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #666666;
+  box-shadow: 0 0 5px rgba(102, 102, 102, 0.2);
+}
+
+.input-field:hover {
+  border-color: #999999;
+}
+
+.questions-section {
+  margin-top: 2rem;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #e1e1e1;
+  padding-bottom: 0.5rem;
+}
+
+.question-item {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: #fafafa;
+  border: 1px solid #e1e1e1;
+  border-radius: 4px;
+  position: relative;
+}
+
+.remove-button {
+  padding: 0.4rem 0.8rem;
+  background: #dc3545;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+.remove-button:hover {
+  background: #c82333;
+}
+
+.choices-section {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+}
+
+.choice-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.checkbox-field {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: #666666;
+  margin: 0;
+}
+
+.add-button {
+  padding: 0.7rem 1.2rem;
+  background: #666666;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 0.5rem;
+}
+
+.add-button:hover {
+  background: #555555;
+}
+
+.submit-button {
+  padding: 0.8rem 1.5rem;
+  background: #007bff;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%;
+  margin-top: 1.5rem;
+}
+
+.submit-button:hover {
+  background: #0056b3;
+}
